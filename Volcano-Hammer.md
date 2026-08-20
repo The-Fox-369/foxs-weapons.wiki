@@ -1,6 +1,6 @@
 The **Volcano Hammer** is the first weapon released in **Fox's Weapons**.
 
-> **Added in:** `0.1.0-alpha.1`
+> **Public release:** `0.1.0-alpha.1`
 
 A heavy volcanic melee weapon built around slow attacks, fire, lava particles, and its **Volcano Smash** ability.
 
@@ -14,16 +14,17 @@ A heavy volcanic melee weapon built around slow attacks, fire, lava particles, a
 | Enchantability | 15 |
 | Attack Damage Modifier | +8 |
 | Attack Speed Modifier | -3.2 |
-| Smash Cooldown | 6 seconds |
+| Swing Length | 15 ticks |
+| Smash Cooldown | 120 ticks / 6 seconds |
 | Smash Durability Cost | 3 |
 
 ---
 
 ## Volcano Smash
 
-Right-click the **top of a block** with the Volcano Hammer to activate Volcano Smash.
+Right-click the **top face of a block** with the Volcano Hammer to activate Volcano Smash.
 
-The ability creates a 3×3 ring of fire around the clicked position:
+The ability attempts to create a 3×3 ring of fire one block above the clicked surface:
 
 ```text
 F F F
@@ -31,39 +32,41 @@ F . F
 F F F
 ```
 
-`F` = Fire  
-`.` = Safe center
+`F` = fire  
+`.` = safe center
 
-The smash:
+The ability:
 
-- Creates up to 8 fire blocks
 - Keeps the center clear
-- Uses normal Minecraft fire-placement rules
-- Can replace things such as tall grass and flowers when necessary
-- Produces lava, flame, and heavy smoke particles
-- Plays a heavy mace-smash sound
+- Can create up to 8 fire blocks
+- Uses Minecraft's normal fire-placement rules
+- Clears replaceable blocks such as grass or flowers when needed
+- Plays the heavy mace-smash sound
+- Creates lava, flame, and large-smoke particles
 - Has a 6-second cooldown
 - Costs 3 durability
 
-If no valid fire positions are available, the ability does not consume durability or activate its cooldown.
+If no valid fire positions can be created, the smash does not consume durability or start its cooldown.
 
 ---
 
 ## Fire Resistance
 
-Holding the Volcano Hammer in either your **main hand or off hand** grants Fire Resistance.
+Holding the Volcano Hammer in either the **main hand or off hand** grants Fire Resistance I.
 
-The effect is constantly refreshed while the hammer is held and disappears shortly after putting it away.
+The effect is refreshed every 10 ticks with a 30-tick duration, so it remains active while the hammer is held and disappears shortly after the weapon is put away.
 
-Simply having the hammer somewhere in your inventory does **not** activate the effect.
+The effect does **not** activate when the hammer is merely sitting elsewhere in the inventory.
 
 ---
 
 ## Lava Particles
 
-While held, the Volcano Hammer constantly drips lava particles near the hand carrying it.
+While held, the hammer produces a dripping-lava particle roughly once every 6 ticks.
 
-A normal dripping-lava particle appears roughly every 6 ticks, with an occasional brighter lava particle.
+An additional brighter lava particle appears every 24 ticks.
+
+The particles are positioned near the arm actually holding the weapon.
 
 ---
 
@@ -83,7 +86,7 @@ I C I
 | C | Magma Cream |
 | B | Blaze Rod |
 
-Crafting the recipe produces **1 Volcano Hammer**.
+Produces **1 Volcano Hammer**.
 
 ---
 
@@ -91,10 +94,30 @@ Crafting the recipe produces **1 Volcano Hammer**.
 
 The Volcano Hammer uses:
 
-- A custom 3D model
-- A custom texture
-- A custom heavy player swing animation
-- Lava particles while held
-- Lava, flame, and heavy smoke effects during Volcano Smash
+- Custom 3D model
+- Custom texture
+- Custom heavy player swing animation
+- Dripping lava particles while held
+- Lava, flame, and heavy-smoke effects during Volcano Smash
 
-The weapon is intentionally designed to feel much heavier than a normal Minecraft sword.
+The item itself is rendered through GeckoLib, while the full-body attack pose is handled by Fox's Weapons' custom player animation system.
+
+---
+
+## Version History
+
+### 0.1.0-alpha.1
+
+Initial public release.
+
+Added:
+
+- Volcano Hammer
+- Custom 3D model and texture
+- Heavy swing animation
+- Volcano Smash
+- 3×3 fire ring
+- Fire Resistance while held
+- Passive lava particles
+- Smash particles and sound
+- Survival crafting recipe
