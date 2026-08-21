@@ -8,29 +8,31 @@ The finished base mod is planned to contain **15 unique weapons**, each with its
 
 ---
 
-## Public Release
+## Modrinth Alpha Releases
 
-The current public Modrinth release is:
+Three alpha builds have been uploaded to Modrinth:
 
-**0.1.0-alpha.1**
+| Version | Weapon |
+|---|---|
+| `0.1.0-alpha.1` | [Volcano Hammer](Volcano-Hammer) |
+| `0.2.0-alpha.1` | [Blunderbuss](Blunderbuss) |
+| `0.3.0-alpha.1` | [Soul Reaper](Soul-Reaper) |
 
-It contains:
+**Latest uploaded alpha:** `0.3.0-alpha.1`
 
-- [Volcano Hammer](Volcano-Hammer)
+The Modrinth project is still under review, so the uploaded versions may not be publicly downloadable yet.
 
 ---
 
-## GitHub Development Build
+## Current Source
 
-The GitHub source is ahead of the current public release.
-
-The current source includes:
+The GitHub source currently contains:
 
 - [Volcano Hammer](Volcano-Hammer)
 - [Blunderbuss](Blunderbuss)
 - [Soul Reaper](Soul-Reaper)
 
-Blunderbuss and Soul Reaper are development content and may still receive balance, animation, visual, or mechanical changes before their public releases.
+The source may move ahead of the latest uploaded Modrinth build during development.
 
 ---
 
@@ -38,7 +40,7 @@ Blunderbuss and Soul Reaper are development content and may still receive balanc
 
 ### Volcano Hammer
 
-A slow, heavy volcanic melee weapon with Fire Resistance while held and a right-click Volcano Smash that creates a 3×3 ring of fire.
+A slow, heavy volcanic melee weapon with Fire Resistance while held and a right-click Volcano Smash that creates a 3x3 ring of fire.
 
 [Read the Volcano Hammer page](Volcano-Hammer)
 
@@ -58,30 +60,37 @@ A heavy scythe whose vanilla jump critical hits steal half a heart from the vict
 
 ## Building From Source
 
-The development source is available at:
+The source is available at:
 
 https://github.com/The-Fox-369/foxs-weapons
 
-On Windows, the project can be assembled with:
+On Windows, assemble the development JAR with:
 
 ```powershell
 .\gradlew.bat assemble
 ```
 
-Development builds may contain content that has not yet been released on Modrinth.
+For a full build:
+
+```powershell
+.\gradlew.bat build
+```
+
+Development builds may contain changes that have not yet been uploaded to Modrinth.
 
 ---
 
 ## Requirements
 
 - Minecraft 26.2
-- NeoForge 26.2
-- GeckoLib 5
+- NeoForge 26.2.0.59
+- GeckoLib 5.5.3
 - Java 25
 
 ---
 
 ## Links
 
+- [Modrinth](https://modrinth.com/mod/foxs-weapons)
 - [Source Code](https://github.com/The-Fox-369/foxs-weapons)
 - [Issue Tracker](https://github.com/The-Fox-369/foxs-weapons/issues)

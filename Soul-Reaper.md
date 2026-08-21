@@ -1,6 +1,10 @@
-The **Soul Reaper** is a heavy scythe built around critical hits and direct life stealing.
+# Soul Reaper
 
-> **Status:** Available in the GitHub development source; not in the current `0.1.0-alpha.1` Modrinth release.
+The **Soul Reaper** is the third weapon added to Fox's Weapons, built around critical hits and direct life stealing.
+
+> **Modrinth version:** `0.3.0-alpha.1`
+
+This alpha has been uploaded to Modrinth. The project is still under review, so it may not be publicly downloadable yet.
 
 Its signature ability activates only when Minecraft confirms a **vanilla jump critical hit**.
 
@@ -94,8 +98,19 @@ The item does not use a separate GeckoLib attack animation. Its attack motion is
 
 ---
 
-## Development Status
+## Version History
 
-The Soul Reaper is currently present in the GitHub development source.
+### 0.3.0-alpha.1
 
-Its balancing, animation, visuals, and mechanics may still change before its public Modrinth release.
+Added:
+
+- Soul Reaper
+- Custom 3D model and texture
+- Custom heavy scythe player animation
+- Critical-hit life steal
+- Extra half-heart damage on successful life-steal crits
+- Up to half a heart transferred to the wielder
+- Soul-particle transfer effect
+- Survival crafting recipe
+
+The weapon may still receive balancing, animation, visual, or mechanical changes during alpha development.

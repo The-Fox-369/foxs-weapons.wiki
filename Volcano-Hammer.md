@@ -1,6 +1,8 @@
+# Volcano Hammer
+
 The **Volcano Hammer** is the first weapon released in **Fox's Weapons**.
 
-> **Public release:** `0.1.0-alpha.1`
+> **Modrinth version:** `0.1.0-alpha.1`
 
 A heavy volcanic melee weapon built around slow attacks, fire, lava particles, and its **Volcano Smash** ability.
 
@@ -24,7 +26,7 @@ A heavy volcanic melee weapon built around slow attacks, fire, lava particles, a
 
 Right-click the **top face of a block** with the Volcano Hammer to activate Volcano Smash.
 
-The ability attempts to create a 3×3 ring of fire one block above the clicked surface:
+The ability attempts to create a 3x3 ring of fire one block above the clicked surface:
 
 ```text
 F F F
@@ -108,7 +110,7 @@ The item itself is rendered through GeckoLib, while the full-body attack pose is
 
 ### 0.1.0-alpha.1
 
-Initial public release.
+Initial Fox's Weapons alpha.
 
 Added:
 
@@ -116,7 +118,7 @@ Added:
 - Custom 3D model and texture
 - Heavy swing animation
 - Volcano Smash
-- 3×3 fire ring
+- 3x3 fire ring
 - Fire Resistance while held
 - Passive lava particles
 - Smash particles and sound

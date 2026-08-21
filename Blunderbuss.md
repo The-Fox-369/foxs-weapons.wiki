@@ -1,8 +1,12 @@
-The **Blunderbuss** is a development weapon in Fox's Weapons and is planned to follow the Volcano Hammer in the public alpha sequence.
+# Blunderbuss
+
+The **Blunderbuss** is the second weapon added to Fox's Weapons.
 
 It is a short-to-medium-range firearm with two firing modes: a precise single shot and a four-pellet spread shot.
 
-> **Status:** Available in the GitHub development source; not in the current `0.1.0-alpha.1` Modrinth release.
+> **Modrinth version:** `0.2.0-alpha.1`
+
+This alpha has been uploaded to Modrinth. The project is still under review, so it may not be publicly downloadable yet.
 
 ---
 
@@ -128,8 +132,18 @@ Produces **1 Blunderbuss**.
 
 ---
 
-## Development Status
+## Version History
 
-The Blunderbuss is currently present in the GitHub development source.
+### 0.2.0-alpha.1
 
-Its balancing, animation, visuals, and mechanics may still change before its public Modrinth release.
+Added:
+
+- Blunderbuss
+- Custom 3D model and texture
+- Single-shot and four-pellet burst firing modes
+- Iron Nugget ammunition
+- Custom firing animation
+- Muzzle flash, smoke trails, impact particles, and knockback
+- Survival crafting recipe
+
+The weapon may still receive balancing, animation, visual, or mechanical changes during alpha development.

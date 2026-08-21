@@ -4,17 +4,18 @@
 
 ### Weapons
 
-- [🔥 Volcano Hammer](Volcano-Hammer)
-- [💥 Blunderbuss](Blunderbuss)
-- [💀 Soul Reaper](Soul-Reaper)
+- [Volcano Hammer](Volcano-Hammer)
+- [Blunderbuss](Blunderbuss)
+- [Soul Reaper](Soul-Reaper)
 
 ### Project
 
 - [Source Code](https://github.com/The-Fox-369/foxs-weapons)
 - [Report an Issue](https://github.com/The-Fox-369/foxs-weapons/issues)
+- [Modrinth](https://modrinth.com/mod/foxs-weapons)
 
 ---
 
-**Public Modrinth release:** `0.1.0-alpha.1`
+**Latest uploaded alpha:** `0.3.0-alpha.1`
 
-The GitHub development source may contain unreleased weapons and changes.
+All three current alpha builds have been uploaded to Modrinth. The project is still under review, so they may not be publicly downloadable yet.
