@@ -104,6 +104,5 @@ More information will be added as development continues.
 - [Modrinth](https://modrinth.com/mod/foxs-weapons)
 - [Source Code](https://github.com/The-Fox-369/foxs-weapons)
 - [Issue Tracker](https://github.com/The-Fox-369/foxs-weapons/issues)
-- [Changelog](https://github.com/The-Fox-369/foxs-weapons/blob/main/CHANGELOG.md)
 
 > **Testing tip:** The dummy is recommended for weapon testing. The Sulfur Cube tried. It was not effective.
