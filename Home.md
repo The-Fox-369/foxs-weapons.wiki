@@ -2,67 +2,73 @@
 
 Welcome to the official wiki for **Fox's Weapons**.
 
-Fox's Weapons is a NeoForge weapon and adventure-focused mod for **Minecraft 26.2**, using **GeckoLib 5** for custom 3D models and animations.
+Fox's Weapons is a NeoForge weapon mod for **Minecraft 26.2**, using **GeckoLib 5** for custom 3D models and animations.
 
 The finished base mod is planned to contain **15 unique weapons**, each with its own mechanics, model, effects, and playstyle.
 
----
+## Current Alpha
 
-## Modrinth Alpha Releases
-
-The following alpha versions have been uploaded to Modrinth:
-
-- `0.1.0-alpha.1` — [Volcano Hammer](Volcano-Hammer)
-- `0.2.0-alpha.1` — [Blunderbuss](Blunderbuss)
-- `0.3.0-alpha.1` — [Soul Reaper](Soul-Reaper)
-
-**Latest uploaded version:** `0.3.0-alpha.1`
-
-The Modrinth project is currently **under review**, so availability may depend on moderation status.
-
----
+`0.4.0-alpha.1` — **Tempest Bow**
 
 ## Current Weapons
 
-### 🔥 Volcano Hammer
+| Weapon | Release | Tier | Repair material |
+|---|---|---:|---|
+| [Volcano Hammer](Volcano-Hammer) | `0.1.0-alpha.1` | 3 | Magma Cream |
+| [Blunderbuss](Blunderbuss) | `0.2.0-alpha.1` | 2 | Iron Ingot |
+| [Soul Reaper](Soul-Reaper) | `0.3.0-alpha.1` | 3 | Diamond |
+| [Tempest Bow](Tempest-Bow) | `0.4.0-alpha.1` | 3 | Copper Ingot |
+
+**4 weapons down. 11 to go.**
+
+## Volcano Hammer
 
 A slow, heavy volcanic melee weapon with Fire Resistance while held and a right-click **Volcano Smash** that creates a 3×3 ring of fire.
 
 [Read the Volcano Hammer page](Volcano-Hammer)
 
-### 💥 Blunderbuss
+## Blunderbuss
 
-A close-range firearm with two firing modes: a precise single shot and a four-pellet burst. It uses **Iron Nuggets** as ammunition.
+A close-range firearm with a precise single shot and a four-pellet burst. It uses **Iron Nuggets** as ammunition.
 
 [Read the Blunderbuss page](Blunderbuss)
 
-### 💀 Soul Reaper
+## Soul Reaper
 
 A heavy scythe built around powerful melee attacks and soul-stealing vanilla jump critical hits.
 
 [Read the Soul Reaper page](Soul-Reaper)
 
-### ⚡ Tempest Bow
+## Tempest Bow
 
-**In development.**
+A storm-powered bow with a **0.25-second full draw** and real vanilla lightning on every marked arrow impact.
 
-A storm-powered bow with an extremely fast draw and a habit of making the weather considerably more hostile.
+Entity?
 
-Tempest Bow is planned for:
+Lightning.
 
-`0.4.0-alpha.1`
+Wall?
 
-**Alpha 4 has not been assembled or uploaded yet.**
+Lightning.
+
+You missed?
+
+Still lightning.
 
 [Read the Tempest Bow page](Tempest-Bow)
 
----
+## Repair and Enchanting
+
+All four current weapons are repairable and enchantable.
+
+- Volcano Hammer — **Magma Cream**, mace-style enchantment direction
+- Blunderbuss — **Iron Ingot**, durability-compatible enchantments
+- Soul Reaper — **Diamond**, spear-like melee enchantment direction
+- Tempest Bow — **Copper Ingot**, bow enchantment direction
 
 ## Development Builds
 
-The GitHub source may contain weapons, balance changes, mechanics, or experiments that are ahead of the currently uploaded Modrinth alpha.
-
-Current development source includes the **Tempest Bow**.
+The GitHub source may contain balance changes, mechanics, fixes, or experiments ahead of an older uploaded alpha.
 
 On Windows:
 
@@ -76,19 +82,15 @@ For the full build:
 .\gradlew.bat build
 ```
 
----
-
 ## Planned Base Mod
 
 Fox's Weapons is planned to contain **15 weapons** across multiple progression tiers.
 
-Some weapons are straightforward upgrades.
+Some are straightforward weapons.
 
 Others are considerably less reasonable.
 
 More information will be added as development continues.
-
----
 
 ## Requirements
 
@@ -96,8 +98,6 @@ More information will be added as development continues.
 - Minecraft 26.2
 - NeoForge 26.2.0.59
 - GeckoLib 5.5.3
-
----
 
 ## Links
 

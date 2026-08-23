@@ -1,32 +1,31 @@
-# 🔥 Volcano Hammer
+# Volcano Hammer
 
-**Release:** `0.1.0-alpha.1`
-
+**Release:** `0.1.0-alpha.1`  
 **Tier:** Tier 3
 
-The **Volcano Hammer** is a slow, heavy volcanic melee weapon and the first weapon added to Fox's Weapons.
+The **Volcano Hammer** is a slow, heavy volcanic melee weapon and the weapon that started Fox's Weapons.
 
-It is designed around heavy attacks, fire, and area control.
+It is built around heavy attacks, fire, area control, and the general principle that weapons should actually do something interesting.
 
----
+## Current Balance
+
+- Durability: **1200**
+- Attack Damage modifier: **+8**
+- Attack Speed modifier: **-3.2**
+- Enchantability: **15**
+- Repair material: **Magma Cream**
 
 ## Main Attack
 
-The Volcano Hammer is a slow melee weapon with a heavy custom swing.
+The Volcano Hammer uses a custom heavy player swing.
 
-It trades attack speed for high impact and durability.
-
----
+It trades attack speed for impact and durability.
 
 ## Passive — Fire Resistance
 
 While the Volcano Hammer is held in either hand, the wielder receives **Fire Resistance**.
 
-The effect disappears shortly after the weapon is put away.
-
 Small lava particles also drip from the held weapon.
-
----
 
 ## Ability — Volcano Smash
 
@@ -45,47 +44,27 @@ F F F
 
 The center remains open so the wielder does not immediately barbecue themselves.
 
-Volcano Smash also produces:
-
-- lava particles
-- flame particles
-- heavy smoke
-- a heavy impact sound
-
----
+Volcano Smash also produces lava, flame, smoke, and impact effects.
 
 ## Volcano Smash Rules
 
 - Cooldown: **6 seconds**
 - Durability cost: **3**
 - Maximum fire blocks: **8**
-- The center is always skipped
+- Center is always skipped
 - Replaceable vegetation may be cleared for fire placement
 - Normal Minecraft fire-placement rules still apply
-
-If no valid fire can be placed, the ability does not consume its normal cooldown or durability cost.
-
----
-
-## Durability
-
-**1200**
-
----
+- If no valid fire can be placed, the normal cooldown and durability cost are not consumed
 
 ## Repair Material
 
 **Magma Cream**
 
----
-
 ## Enchantments
 
 The Volcano Hammer is intended to use a **mace-style enchantment family**.
 
-Enchantments are still being tested during development.
-
----
+It also participates in durability-compatible enchanting.
 
 ## Recipe
 
@@ -101,16 +80,10 @@ I C I
 - `C` — Magma Cream
 - `B` — Blaze Rod
 
----
-
 ## Notes
 
-The Volcano Hammer was the weapon that started Fox's Weapons.
-
-It also established one of the mod's most important design principles:
+The Volcano Hammer established one of the mod's main design rules:
 
 **Weapons should actually do something interesting.**
-
----
 
 [Back to Home](Home)
