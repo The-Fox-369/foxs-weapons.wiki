@@ -1,119 +1,123 @@
-# Blunderbuss
+# 💥 Blunderbuss
 
-The **Blunderbuss** is the second weapon added to Fox's Weapons.
+**Release:** `0.2.0-alpha.1`
 
-It is a short-to-medium-range firearm with two firing modes: a precise single shot and a four-pellet spread shot.
+**Tier:** Tier 2
 
-> **Modrinth version:** `0.2.0-alpha.1`
+The **Blunderbuss** is a close-range firearm built around two firing modes.
 
-This alpha has been uploaded to Modrinth. The project is still under review, so it may not be publicly downloadable yet.
-
----
-
-## Stats
-
-| Stat | Value |
-|---|---:|
-| Durability | 450 |
-| Range | 32 blocks |
-| Single-Shot Damage | 4 health / 2 hearts |
-| Burst Pellet Damage | 2.5 health / 1.25 hearts each |
-| Burst Pellet Count | 4 |
-| Maximum Burst Damage | 10 health / 5 hearts if all 4 hit |
-| Single-Shot Cooldown | 12 ticks / 0.6 seconds |
-| Burst Cooldown | 24 ticks / 1.2 seconds |
-| Durability Cost | 1 per trigger pull |
-| Ammo Cost | 1 Iron Nugget per trigger pull |
-
----
-
-## Controls
-
-### Left Click — Single Shot
-
-Left click fires:
-
-- 1 pellet
-- Very low spread
-- 4 damage
-- 12-tick cooldown
-
-This is the more accurate firing mode.
-
-### Right Click — Burst Shot
-
-Right click fires:
-
-- 4 pellets
-- Wider spread
-- 2.5 damage per pellet
-- 24-tick cooldown
-
-If all four pellets hit the same target, the hit is combined into one damage call for a maximum of 10 damage.
+It is strongest when used aggressively at short range.
 
 ---
 
 ## Ammunition
 
-The Blunderbuss uses **Iron Nuggets** as ammunition.
+The Blunderbuss uses:
 
-Every trigger pull consumes exactly **1 Iron Nugget**, whether using single-shot or burst mode.
+**Iron Nuggets**
 
-If the player has no Iron Nuggets, the weapon displays:
+One trigger pull consumes one Iron Nugget.
 
-```text
-Need an Iron Nugget
-```
+In Creative Mode, ammunition is unlimited.
 
-Creative-mode players have infinite ammunition.
+---
+
+## Left Click — Precise Shot
+
+Left click fires:
+
+- 1 pellet
+- very low spread
+- long effective accuracy
+- fast cooldown
+
+This is the more reliable option for targets that are not standing directly in front of your face.
+
+---
+
+## Right Click — Burst
+
+Right click fires:
+
+**4 pellets**
+
+The pellets have much greater spread than the precise shot.
+
+At close range, several or all pellets can hit the same target.
+
+At longer range, the burst becomes much less predictable.
+
+---
+
+## Range
+
+Maximum pellet range:
+
+**32 blocks**
+
+Pellets stop when they hit solid blocks.
 
 ---
 
 ## Pellet System
 
-The Blunderbuss does not spawn normal projectile entities.
+The Blunderbuss does not spawn physical bullet entities.
 
-Each pellet is calculated procedurally using:
+Its shots are calculated procedurally:
 
-1. The player's look direction
-2. Random spread
-3. A block raycast
-4. A living-entity intersection check
-5. Damage at the first valid hit
-6. A visible smoke tracer
+```text
+Fire
+↓
+Generate pellet direction
+↓
+Raycast toward blocks
+↓
+Check living entities
+↓
+Find nearest valid impact
+↓
+Spawn tracer / impact particles
+↓
+Apply damage
+```
 
-Pellets stop when they hit a block.
-
-When multiple burst pellets hit the same target on the same shot, their damage is aggregated before being applied.
-
----
-
-## Knockback
-
-Successful hits apply shotgun-style knockback.
-
-The more pellets from a burst that hit the same target, the stronger the push becomes.
-
----
-
-## Firing Effects
-
-Every shot uses:
-
-- Custom GeckoLib firing animation
-- Player recoil pose
-- Explosion-style firing sound
-- Flame muzzle flash
-- Large smoke cloud
-- Smoke tracer along each pellet path
-- Critical-hit particles on entity impact
-- Poof particles on block impact
-
-Burst fire uses a larger muzzle flash, more smoke, and a heavier/lower firing sound than the single shot.
+This keeps the weapon fast and avoids creating unnecessary projectile entities.
 
 ---
 
-## Crafting Recipe
+## Multiple Pellet Hits
+
+If several burst pellets hit the same target during one shot, their damage is combined into one damage event.
+
+This avoids Minecraft's normal damage invulnerability interfering with pellets fired on the same tick.
+
+More pellets hitting the target also means stronger knockback.
+
+---
+
+## Durability
+
+**450**
+
+One durability is consumed per trigger pull.
+
+---
+
+## Repair Material
+
+**Iron Ingot**
+
+---
+
+## Enchantments
+
+The Blunderbuss currently uses durability-compatible enchantments.
+
+Gun-specific enchantments may be considered later rather than pretending the Blunderbuss is secretly a bow.
+
+---
+
+## Recipe
 
 ```text
 I I I
@@ -121,29 +125,17 @@ W G I
 W W S
 ```
 
-| Symbol | Ingredient |
-|---|---|
-| I | Iron Ingot |
-| W | Any Minecraft plank |
-| G | Gunpowder |
-| S | Stick |
-
-Produces **1 Blunderbuss**.
+- `I` — Iron Ingot
+- `W` — Wooden Plank
+- `G` — Gunpowder
+- `S` — Stick
 
 ---
 
-## Version History
+## Development Note
 
-### 0.2.0-alpha.1
+Damage values may differ between uploaded alpha releases and the latest development source while balance testing continues.
 
-Added:
+---
 
-- Blunderbuss
-- Custom 3D model and texture
-- Single-shot and four-pellet burst firing modes
-- Iron Nugget ammunition
-- Custom firing animation
-- Muzzle flash, smoke trails, impact particles, and knockback
-- Survival crafting recipe
-
-The weapon may still receive balancing, animation, visual, or mechanical changes during alpha development.
+[Back to Home](Home)

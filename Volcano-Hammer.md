@@ -1,32 +1,38 @@
-# Volcano Hammer
+# 🔥 Volcano Hammer
 
-The **Volcano Hammer** is the first weapon released in **Fox's Weapons**.
+**Release:** `0.1.0-alpha.1`
 
-> **Modrinth version:** `0.1.0-alpha.1`
+**Tier:** Tier 3
 
-A heavy volcanic melee weapon built around slow attacks, fire, lava particles, and its **Volcano Smash** ability.
+The **Volcano Hammer** is a slow, heavy volcanic melee weapon and the first weapon added to Fox's Weapons.
 
----
-
-## Stats
-
-| Stat | Value |
-|---|---:|
-| Durability | 1200 |
-| Enchantability | 15 |
-| Attack Damage Modifier | +8 |
-| Attack Speed Modifier | -3.2 |
-| Swing Length | 15 ticks |
-| Smash Cooldown | 120 ticks / 6 seconds |
-| Smash Durability Cost | 3 |
+It is designed around heavy attacks, fire, and area control.
 
 ---
 
-## Volcano Smash
+## Main Attack
 
-Right-click the **top face of a block** with the Volcano Hammer to activate Volcano Smash.
+The Volcano Hammer is a slow melee weapon with a heavy custom swing.
 
-The ability attempts to create a 3x3 ring of fire one block above the clicked surface:
+It trades attack speed for high impact and durability.
+
+---
+
+## Passive — Fire Resistance
+
+While the Volcano Hammer is held in either hand, the wielder receives **Fire Resistance**.
+
+The effect disappears shortly after the weapon is put away.
+
+Small lava particles also drip from the held weapon.
+
+---
+
+## Ability — Volcano Smash
+
+Right-click the **top face of a block** to perform Volcano Smash.
+
+The hammer attempts to create a 3×3 ring of fire:
 
 ```text
 F F F
@@ -37,42 +43,51 @@ F F F
 `F` = fire  
 `.` = safe center
 
-The ability:
+The center remains open so the wielder does not immediately barbecue themselves.
 
-- Keeps the center clear
-- Can create up to 8 fire blocks
-- Uses Minecraft's normal fire-placement rules
-- Clears replaceable blocks such as grass or flowers when needed
-- Plays the heavy mace-smash sound
-- Creates lava, flame, and large-smoke particles
-- Has a 6-second cooldown
-- Costs 3 durability
+Volcano Smash also produces:
 
-If no valid fire positions can be created, the smash does not consume durability or start its cooldown.
+- lava particles
+- flame particles
+- heavy smoke
+- a heavy impact sound
 
 ---
 
-## Fire Resistance
+## Volcano Smash Rules
 
-Holding the Volcano Hammer in either the **main hand or off hand** grants Fire Resistance I.
+- Cooldown: **6 seconds**
+- Durability cost: **3**
+- Maximum fire blocks: **8**
+- The center is always skipped
+- Replaceable vegetation may be cleared for fire placement
+- Normal Minecraft fire-placement rules still apply
 
-The effect is refreshed every 10 ticks with a 30-tick duration, so it remains active while the hammer is held and disappears shortly after the weapon is put away.
-
-The effect does **not** activate when the hammer is merely sitting elsewhere in the inventory.
-
----
-
-## Lava Particles
-
-While held, the hammer produces a dripping-lava particle roughly once every 6 ticks.
-
-An additional brighter lava particle appears every 24 ticks.
-
-The particles are positioned near the arm actually holding the weapon.
+If no valid fire can be placed, the ability does not consume its normal cooldown or durability cost.
 
 ---
 
-## Crafting Recipe
+## Durability
+
+**1200**
+
+---
+
+## Repair Material
+
+**Magma Cream**
+
+---
+
+## Enchantments
+
+The Volcano Hammer is intended to use a **mace-style enchantment family**.
+
+Enchantments are still being tested during development.
+
+---
+
+## Recipe
 
 ```text
 M D M
@@ -80,46 +95,22 @@ I C I
   B
 ```
 
-| Symbol | Ingredient |
-|---|---|
-| M | Magma Block |
-| D | Diamond |
-| I | Iron Ingot |
-| C | Magma Cream |
-| B | Blaze Rod |
-
-Produces **1 Volcano Hammer**.
+- `M` — Magma Block
+- `D` — Diamond
+- `I` — Iron Ingot
+- `C` — Magma Cream
+- `B` — Blaze Rod
 
 ---
 
-## Visuals and Animation
+## Notes
 
-The Volcano Hammer uses:
+The Volcano Hammer was the weapon that started Fox's Weapons.
 
-- Custom 3D model
-- Custom texture
-- Custom heavy player swing animation
-- Dripping lava particles while held
-- Lava, flame, and heavy-smoke effects during Volcano Smash
+It also established one of the mod's most important design principles:
 
-The item itself is rendered through GeckoLib, while the full-body attack pose is handled by Fox's Weapons' custom player animation system.
+**Weapons should actually do something interesting.**
 
 ---
 
-## Version History
-
-### 0.1.0-alpha.1
-
-Initial Fox's Weapons alpha.
-
-Added:
-
-- Volcano Hammer
-- Custom 3D model and texture
-- Heavy swing animation
-- Volcano Smash
-- 3x3 fire ring
-- Fire Resistance while held
-- Passive lava particles
-- Smash particles and sound
-- Survival crafting recipe
+[Back to Home](Home)

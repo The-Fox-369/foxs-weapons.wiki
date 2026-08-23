@@ -1,72 +1,86 @@
-# Soul Reaper
+# 💀 Soul Reaper
 
-The **Soul Reaper** is the third weapon added to Fox's Weapons, built around critical hits and direct life stealing.
+**Release:** `0.3.0-alpha.1`
 
-> **Modrinth version:** `0.3.0-alpha.1`
+**Tier:** Tier 3
 
-This alpha has been uploaded to Modrinth. The project is still under review, so it may not be publicly downloadable yet.
-
-Its signature ability activates only when Minecraft confirms a **vanilla jump critical hit**.
+The **Soul Reaper** is a heavy scythe built around slow, powerful melee attacks and soul-stealing critical hits.
 
 ---
 
-## Stats
+## Main Attack
 
-| Stat | Value |
-|---|---:|
-| Durability | 1450 |
-| Enchantability | 15 |
-| Attack Damage Modifier | +9 |
-| Attack Speed Modifier | -3.1 |
-| Swing Length | 16 ticks |
-| Life Steal | 1 health / half a heart |
+The Soul Reaper is intentionally slow.
+
+It is designed to hit hard rather than attack rapidly.
+
+It also uses a custom player swing animation.
 
 ---
 
-## Life Steal
+## Ability — Soul Steal
 
-The Soul Reaper's life-steal ability triggers when all of the following are true:
+Soul Steal activates on a real **vanilla jump critical hit**.
 
-- The attacker is a player
-- The Soul Reaper is in the player's main hand
-- The attack is direct melee damage
-- Minecraft classifies the hit as a vanilla critical
-- The target is a living entity
-- The target actually loses health
+The weapon does not guess whether an attack was a critical based on fall distance or timing.
 
-When the critical hit succeeds:
+Minecraft's actual critical-hit event is used.
 
-1. The victim takes the normal critical-hit damage
-2. The Soul Reaper adds **1 extra health point**, equal to **half a heart**
-3. The wielder heals by up to that same **half heart**
+When a valid Soul Reaper critical connects:
 
-This is actual health transfer: the victim loses extra health and the attacker receives the stolen health.
-
-If the target takes no real health damage, there is nothing to steal.
-
----
-
-## Soul Drain Effect
-
-When life steal succeeds, Soul particles travel from the victim toward the attacker.
-
-The trail is spawned between the victim's upper body and the player's upper body as visible confirmation that the transfer happened.
+```text
+Critical hit
+↓
+Extra damage
+↓
+Health stolen from victim
+↓
+Health transferred to wielder
+↓
+Soul particles travel toward player
+```
 
 ---
 
-## Critical-Hit Detection
+## Soul Effects
 
-The Soul Reaper does not guess whether a hit was critical using fall distance or attack timing.
+A successful Soul Steal creates visible soul particles:
 
-It listens for Minecraft's actual vanilla critical-hit event and only marks the exact target that was critically hit.
-
-The following damage event must match that same attacker and same victim before the life-steal effect is applied.
-
-This prevents unrelated damage or projectiles from accidentally triggering the ability.
+- around the victim
+- between the victim and wielder
+- around the wielder when the soul arrives
 
 ---
 
-## Crafting Recipe
+## Important
+
+A normal hit does **not** trigger Soul Steal.
+
+The attack must be recognised by Minecraft as a vanilla critical hit.
+
+---
+
+## Durability
+
+**1450**
+
+---
+
+## Repair Material
+
+**Diamond**
+
+---
+
+## Enchantments
+
+The Soul Reaper is being treated as a **spear-like melee weapon** for enchantment compatibility.
+
+Enchantments are still being tested during development.
+
+---
+
+## Recipe
 
 ```text
 D S D
@@ -74,43 +88,19 @@ D S D
   B
 ```
 
-| Symbol | Ingredient |
-|---|---|
-| D | Diamond |
-| S | Wither Skeleton Skull |
-| I | Iron Ingot |
-| B | Blaze Rod |
-
-Produces **1 Soul Reaper**.
+- `D` — Diamond
+- `S` — Wither Skeleton Skull
+- `I` — Iron Ingot
+- `B` — Blaze Rod
 
 ---
 
-## Visuals and Animation
+## Development Note
 
-The Soul Reaper uses:
+The latest GitHub source contains balance changes ahead of the uploaded `0.3.0-alpha.1` build.
 
-- Custom 3D model
-- Custom texture
-- Custom heavy scythe player animation
-- Soul particles when life steal succeeds
-
-The item does not use a separate GeckoLib attack animation. Its attack motion is handled by Fox's Weapons' shared player-animation system.
+Values shown by development builds may therefore differ from the currently uploaded alpha.
 
 ---
 
-## Version History
-
-### 0.3.0-alpha.1
-
-Added:
-
-- Soul Reaper
-- Custom 3D model and texture
-- Custom heavy scythe player animation
-- Critical-hit life steal
-- Extra half-heart damage on successful life-steal crits
-- Up to half a heart transferred to the wielder
-- Soul-particle transfer effect
-- Survival crafting recipe
-
-The weapon may still receive balancing, animation, visual, or mechanical changes during alpha development.
+[Back to Home](Home)

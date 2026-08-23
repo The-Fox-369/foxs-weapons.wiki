@@ -2,7 +2,7 @@
 
 Welcome to the official wiki for **Fox's Weapons**.
 
-Fox's Weapons is a NeoForge weapon mod for Minecraft 26.2 using GeckoLib 5 for custom 3D rendering and animations.
+Fox's Weapons is a NeoForge weapon and adventure-focused mod for **Minecraft 26.2**, using **GeckoLib 5** for custom 3D models and animations.
 
 The finished base mod is planned to contain **15 unique weapons**, each with its own mechanics, model, effects, and playstyle.
 
@@ -10,82 +10,92 @@ The finished base mod is planned to contain **15 unique weapons**, each with its
 
 ## Modrinth Alpha Releases
 
-Three alpha builds have been uploaded to Modrinth:
+The following alpha versions have been uploaded to Modrinth:
 
-| Version | Weapon |
-|---|---|
-| `0.1.0-alpha.1` | [Volcano Hammer](Volcano-Hammer) |
-| `0.2.0-alpha.1` | [Blunderbuss](Blunderbuss) |
-| `0.3.0-alpha.1` | [Soul Reaper](Soul-Reaper) |
+- `0.1.0-alpha.1` — [Volcano Hammer](Volcano-Hammer)
+- `0.2.0-alpha.1` — [Blunderbuss](Blunderbuss)
+- `0.3.0-alpha.1` — [Soul Reaper](Soul-Reaper)
 
-**Latest uploaded alpha:** `0.3.0-alpha.1`
+**Latest uploaded version:** `0.3.0-alpha.1`
 
-The Modrinth project is still under review, so the uploaded versions may not be publicly downloadable yet.
+The Modrinth project is currently **under review**, so availability may depend on moderation status.
 
 ---
 
-## Current Source
+## Current Weapons
 
-The GitHub source currently contains:
+### 🔥 Volcano Hammer
 
-- [Volcano Hammer](Volcano-Hammer)
-- [Blunderbuss](Blunderbuss)
-- [Soul Reaper](Soul-Reaper)
-
-The source may move ahead of the latest uploaded Modrinth build during development.
-
----
-
-## Weapons
-
-### Volcano Hammer
-
-A slow, heavy volcanic melee weapon with Fire Resistance while held and a right-click Volcano Smash that creates a 3x3 ring of fire.
+A slow, heavy volcanic melee weapon with Fire Resistance while held and a right-click **Volcano Smash** that creates a 3×3 ring of fire.
 
 [Read the Volcano Hammer page](Volcano-Hammer)
 
-### Blunderbuss
+### 💥 Blunderbuss
 
-A close-range firearm with two firing modes: a precise single shot and a four-pellet spread shot. It uses Iron Nuggets as ammunition.
+A close-range firearm with two firing modes: a precise single shot and a four-pellet burst. It uses **Iron Nuggets** as ammunition.
 
 [Read the Blunderbuss page](Blunderbuss)
 
-### Soul Reaper
+### 💀 Soul Reaper
 
-A heavy scythe whose vanilla jump critical hits steal half a heart from the victim and transfer it to the wielder.
+A heavy scythe built around powerful melee attacks and soul-stealing vanilla jump critical hits.
 
 [Read the Soul Reaper page](Soul-Reaper)
 
+### ⚡ Tempest Bow
+
+**In development.**
+
+A storm-powered bow with an extremely fast draw and a habit of making the weather considerably more hostile.
+
+Tempest Bow is planned for:
+
+`0.4.0-alpha.1`
+
+**Alpha 4 has not been assembled or uploaded yet.**
+
+[Read the Tempest Bow page](Tempest-Bow)
+
 ---
 
-## Building From Source
+## Development Builds
 
-The source is available at:
+The GitHub source may contain weapons, balance changes, mechanics, or experiments that are ahead of the currently uploaded Modrinth alpha.
 
-https://github.com/The-Fox-369/foxs-weapons
+Current development source includes the **Tempest Bow**.
 
-On Windows, assemble the development JAR with:
+On Windows:
 
 ```powershell
 .\gradlew.bat assemble
 ```
 
-For a full build:
+For the full build:
 
 ```powershell
 .\gradlew.bat build
 ```
 
-Development builds may contain changes that have not yet been uploaded to Modrinth.
+---
+
+## Planned Base Mod
+
+Fox's Weapons is planned to contain **15 weapons** across multiple progression tiers.
+
+Some weapons are straightforward upgrades.
+
+Others are considerably less reasonable.
+
+More information will be added as development continues.
 
 ---
 
 ## Requirements
 
+- Java 25
 - Minecraft 26.2
 - NeoForge 26.2.0.59
 - GeckoLib 5.5.3
-- Java 25
 
 ---
 
@@ -94,3 +104,6 @@ Development builds may contain changes that have not yet been uploaded to Modrin
 - [Modrinth](https://modrinth.com/mod/foxs-weapons)
 - [Source Code](https://github.com/The-Fox-369/foxs-weapons)
 - [Issue Tracker](https://github.com/The-Fox-369/foxs-weapons/issues)
+- [Changelog](https://github.com/The-Fox-369/foxs-weapons/blob/main/CHANGELOG.md)
+
+> **Testing tip:** The dummy is recommended for weapon testing. The Sulfur Cube tried. It was not effective.
